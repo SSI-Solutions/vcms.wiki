@@ -6,7 +6,7 @@
 
 ### Connector
 
-This component exposes a public API for triggering the connection process between the vcms cloud agent and any other SSI agents. It uses the Aries Facade API.
+This component exposes a public API for triggering the connection process between the VCMS cloud agent and any other SSI agents. It uses the Aries Facade API.
 
 The connector is Spring Boot web-application. Its only state is persisted in its own relational database.
 
@@ -14,7 +14,7 @@ The connector has a rabbitmq listener to catch and process connection events com
 
 ### Issuer
 
-This component exposes a public API for triggering the issuing process between the VCMS cloud agent and any other SSI agent. It depends on the Aries Facade API.
+This component exposes a public API for triggering the issuing process between the VCMS cloud agent and any other SSI agents. It depends on the Aries Facade API.
 
 The issuer is a Spring Boot web-application. Its only state is persisted in its own relational database.
 
@@ -22,7 +22,7 @@ The issuer has a rabbitmq listener to catch and process credential exchange even
 
 ### Verifier
 
-This component exposes a public API for triggering the verification process between the VCMS cloud agent and any other SSI agent.
+This component exposes a public API for triggering the verification process between the VCMS cloud agent and any other SSI agents.
 
 It depends on the Aries Facade API.
 
