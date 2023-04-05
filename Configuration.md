@@ -106,6 +106,7 @@ This component is build upon Spring Boot and also support common Spring Boot con
 | DID_ENDPOINT_URL | Mandatory   | Specifies the public endpoints to put into DIDDocs to inform other agents of where they should send messages destined for this agent. |
 | TAILS_SERVER_URL | Mandatory   | The public URL of the [Tails file server](https://github.com/bcgov/indy-tails-server). Currently the Tails server is a compulsory part of the deployment, even if revocation is not actively used. |
 | ACAPY_LOG_LEVEL  | Mandatory   | Log level of the ACA-Py instance. Examples: <pre>INFO</pre>, <pre>DEBUG</pre>|
+| ACAPY_DEBUG_WEBHOOKS | Optional | Defaults to true. Using the debug mode is required to VCMS to fetch the revealed attributes after a presentation. Please the acapy docs to learn more about this configuration.|
 
 \* Properties marked by a star are confidential and should be stored securely
 
