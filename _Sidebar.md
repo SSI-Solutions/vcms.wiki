@@ -1,4 +1,5 @@
 - [Home](https://github.com/SSI-Solutions/vcms/wiki/)
+- [User Guide](https://github.com/SSI-Solutions/vcms/wiki/User-Guide)
 - [Architecture](https://github.com/SSI-Solutions/vcms/wiki/Architecture)
   - [System Context](https://github.com/SSI-Solutions/vcms/wiki/System-Context)
   - [Component View](https://github.com/SSI-Solutions/vcms/wiki/Component-View)
