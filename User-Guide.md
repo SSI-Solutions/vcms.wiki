@@ -45,3 +45,48 @@ The state should be `"VC_ISSUED"`, meaning the mobile wallet successfully accept
 
 
 # Verify and present a credential
+
+1. Get a list of available credential definitions
+```
+GET https://verifier.backend/issue/credentials/definitions
+```
+If unsure, review the available credential definitions on the verifier server. You do not need to do this if you already know the `credentialDefinitionId`.
+
+2. Create a new connection and invitation process
+```
+POST https://connector.backend/connection/invitation
+```
+
+The resulting `connectionId` will be used later on to track this connection in VCMS.
+Use the `invitationUrl` is necessary for the mobile wallet app to receive the invitation. This is normally done by representing this URL as a QR code, and scanning it from a mobile wallet application.
+
+3. Poll for the connection status
+```
+GET https://connector.backend/connection/`connectionId`
+```
+
+Wait for the result to be `"responded"`, meaning the mobile wallet accepted the connection.
+
+4. Request a verification on the existing connection
+```
+POST https://verifier.backend/verify/process
+```
+The JSON message towards the issuer specify the `connectionId` received above, the chosen `credentialDefinitionId`, and the `attributes` as a list of names field names requested to be revealed. Typically all attributes available on the credDef are included.
+
+Note the resulting `processId`, representing the verification process in VCMS.
+
+5. Poll for the verification state
+```
+GET https://verifier.backend/verify/process/`processId`/state
+```
+
+The state should be `"VERIFIED"`, meaning the mobile wallet accepted the request, and presented a valid credential.
+
+6. Request the presented claims on the successful verification
+
+```
+GET https://verifier.backend/verify/process/`processId`/claims
+```
+
+The resulting JSON object collects the key-value pairs for the revealed attributes names and values.
+The verification process is completed.
