@@ -22,6 +22,8 @@ The configurations of each component are mainly done over environment variables.
 | RABBITMQ_DEFAULT_USER      | Mandatory   | User for the RabbitMQ connection |
 | RABBITMQ_DEFAULT_PASS (*)  | Mandatory   | Used for the RabbitMQ connection. For VCMS a single value is used, all services use the same tech user to access the message queue|
 | RABBIT_MQ_QUEUE_CONNECTION | Mandatory   | Message queue name for connection events. |
+| SERVER_SWAGGER_URL | Optional    | Define the deployed public server URL as used by the Swagger UI.|
+| SERVER_SWAGGER_DESCRIPTION | Optional    | Short description of the deployment environment in Swagger UI.|
 
 \* Properties marked by a star are confidential and should be stored securely
 
@@ -47,6 +49,8 @@ This component is build upon Spring Boot and also support common Spring Boot con
 | RABBITMQ_DEFAULT_USER      | Mandatory   | User for the RabbitMQ connection |
 | RABBITMQ_DEFAULT_PASS (*)  | Mandatory   | Used for the RabbitMQ connection. For VCMS a single value is used, all services use the same tech user to access the message queue|
 | RABBITMQ_CREDENTIAL_Q      | Mandatory   | Message queue name for credentials events. |
+| SERVER_SWAGGER_URL | Optional    | Define the deployed public server URL as used by the Swagger UI.|
+| SERVER_SWAGGER_DESCRIPTION | Optional    | Short description of the deployment environment in Swagger UI.|
 
 \* Properties marked by a star are confidential and should be stored securely
 
@@ -73,6 +77,8 @@ This component is build upon Spring Boot and also support common Spring Boot con
 | RABBITMQ_DEFAULT_PASS (*)     | Mandatory   | Used for the RabbitMQ connection. For VCMS a single value is used, all services use the same tech user to access the message queue|
 | RABBIT_MQ_QUEUE_PROOF         | Mandatory   | Message queue name for credential proof events. |
 | SSI_CONFIGURATION_CRE_DEF_IDS | Optional    | Comma delimited list of accepted preexisting credentials definition that are accepted |
+| SERVER_SWAGGER_URL | Optional    | Define the deployed public server URL as used by the Swagger UI.|
+| SERVER_SWAGGER_DESCRIPTION | Optional    | Short description of the deployment environment in Swagger UI.|
 
 \* Properties marked by a star are confidential and should be stored securely
 
