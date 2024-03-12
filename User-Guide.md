@@ -25,7 +25,7 @@ Use the `invitationUrl` is necessary for the mobile wallet app to receive the in
 GET https://connector.backend/connection/`connectionId`
 ```
 
-Wait for the result to be `"responded"`, meaning the mobile wallet accepted the connection.
+Wait for the result to be `"responded"` or `"established"`, meaning the mobile wallet accepted the connection.
 
 4. Create a new issuing process for the existing connection
 ```
@@ -65,7 +65,7 @@ Use the `invitationUrl` is necessary for the mobile wallet app to receive the in
 GET https://connector.backend/connection/`connectionId`
 ```
 
-Wait for the result to be `"responded"`, meaning the mobile wallet accepted the connection.
+Wait for the result to be `"responded"` or `"established"`, meaning the mobile wallet accepted the connection.
 
 4. Request a verification on the existing connection
 ```
